@@ -30,8 +30,6 @@ Artifacts are written under `--out` (default: `hardax_output/`):
 - `html_report_<ts>/audit_report.html`
 - `html_report_<ts>/audit_report.csv`
 
-## Typical Workflow (Mermaid)
-
 ## Tool Flow
 
 ```mermaid
