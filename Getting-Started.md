@@ -31,15 +31,42 @@ Artifacts are written under `--out` (default: `hardax_output/`):
 - `html_report_<ts>/audit_report.csv`
 
 ## Typical Workflow (Mermaid)
+
+## Tool Flow
+
 ```mermaid
-sequenceDiagram
-  participant U as User
-  participant H as HARDAX
-  participant Dev as Device
-  U->>H: run CLI (ADB/SSH)
-  H->>Dev: shell probes
-  H->>H: detect root / choose fallbacks
-  H->>Dev: run checks
-  H->>H: evaluate severity & aggregate
-  H->>U: write TXT/CSV/HTML reports
+flowchart TD
+    A([Start HARDAX]) --> B{Mode?}
+    B -->|ADB| C[USB/Network Connection]
+    B -->|SSH| D[SSH Connection]
+    C --> E[Detect Device]
+    D --> E
+    E --> F{Found?}
+    F -->|No| G([Exit])
+    F -->|Yes| H[Get Device Info]
+    H --> I[Detect Root Status]
+    I --> J[Load 18 JSON Files]
+    J --> K[490 Security Checks]
+    K --> L[For Each Check]
+    L --> M{ADB Connected?}
+    M -->|No| N[Auto-Reconnect]
+    N -->|Fail| O[⚪ SKIPPED]
+    M -->|Yes| P[Run Command]
+    N -->|OK| P
+    P --> Q[Capture Output]
+    Q --> R{Evaluate}
+    R -->|Empty + safe| S[✅ SAFE]
+    R -->|Match pattern| S
+    R -->|Null value| T[🟣 VERIFY]
+    R -->|No match| U{Level?}
+    U -->|critical| V[🔴 CRITICAL]
+    U -->|warning| W[🟡 WARNING]
+    U -->|info| X[🔵 INFO]
+    S & T & V & W & X & O --> Y[Store Result]
+    Y --> Z{More?}
+    Z -->|Yes| L
+    Z -->|No| AA[Certificate Audit]
+    AA --> AB[Generate Reports]
+    AB --> AC[TXT + CSV + HTML]
+    AC --> AD([Done])
 ```
