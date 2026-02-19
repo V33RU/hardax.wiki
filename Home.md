@@ -1,6 +1,6 @@
 <html><head></head><body><h1>HARDAX - Hardening Audit eXaminer</h1>
 
-<h2>Overview</h2>
+<h2>Description</h2>
 <p><strong>HARDAX</strong> (Hardening Audit eXaminer) is a comprehensive Android security configuration auditor designed for penetration testers, security researchers, and compliance auditors. It performs <strong>537+ security checks</strong> across <strong>19 categories</strong> to assess the security posture of Android devices.</p>
 <h2>Key Features</h2>
 
@@ -24,7 +24,7 @@ Feature | Description
 ║  Android: 14 | API: 34 | Build: UQ1A.240205.004              ║
 ║  Root: magisk (v26.4)                                        ║
 ╠══════════════════════════════════════════════════════════════╣
-║  ✓ SAFE: 312    ⚠ WARNING: 89    ✗ CRITICAL: 23              ║
+║  ✓ SAFE: 312    ⚠ WARNING: 89    ✗ CRITICAL: 23             ║
 ║  ? VERIFY: 45   ℹ INFO: 68                                   ║
 ╚══════════════════════════════════════════════════════════════╝
 </code></pre>
@@ -37,19 +37,7 @@ Feature | Description
 <li>[[Extending HARDAX]] - Adding custom security checks</li>
 <li>[[FAQ]] - Frequently asked questions</li>
 </ul>
-<h2>Author</h2>
-<p><strong>Mr-IoT</strong> | <a href="https://github.com/iotsrg">IOTSRG</a> (IoT Security Research Group)</p>
-<h2>License</h2>
-<p>MIT License - See <a href="https://claude.ai/blob/main/LICENSE">LICENSE</a> for details.</p>
-<hr>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/version-2.0-blue.svg" alt="Version 2.0">
-  <img src="https://img.shields.io/badge/python-3.6+-green.svg" alt="Python 3.6+">
-  <img src="https://img.shields.io/badge/platform-Android-brightgreen.svg" alt="Android">
-  <img src="https://img.shields.io/badge/checks-537+-orange.svg" alt="537+ Checks">
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License">
-</p>
 
 ## Overview
 
