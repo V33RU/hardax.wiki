@@ -39,10 +39,6 @@ Feature | Description
 </ul>
 
 
-## Overview
-
-**HARDAX** (Hardening Audit eXaminer) is a comprehensive Android security configuration auditor designed for penetration testers, security researchers, and compliance auditors. It performs **537+ security checks** across **19 categories** to assess the security posture of Android devices.
-
 ## Key Features
 
 | Feature | Description |
