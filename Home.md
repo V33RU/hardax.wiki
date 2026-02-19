@@ -57,4 +57,4 @@ python3 hardax.py
 
 ## Author
 
-**Mr-IoT** | [[IOTSRG](https://github.com/iotsrg)](https://github.com/iotsrg) (IoT Security Research Group)
+**Mr-IoT** | [[IOTSRG](https://github.com/iotsrg)]
