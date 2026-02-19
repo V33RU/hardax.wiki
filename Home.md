@@ -24,7 +24,7 @@ Feature | Description
 ║  Android: 14 | API: 34 | Build: UQ1A.240205.004              ║
 ║  Root: magisk (v26.4)                                        ║
 ╠══════════════════════════════════════════════════════════════╣
-║  ✓ SAFE: 312    ⚠ WARNING: 89    ✗ CRITICAL: 23             ║
+║  ✓ SAFE: 312    ⚠ WARNING: 89    ✗ CRITICAL: 23              ║
 ║  ? VERIFY: 45   ℹ INFO: 68                                   ║
 ╚══════════════════════════════════════════════════════════════╝
 </code></pre>
