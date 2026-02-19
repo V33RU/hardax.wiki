@@ -1,11 +1,5 @@
 <html><head></head><body><h1>HARDAX - Hardening Audit eXaminer</h1>
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/version-2.0-blue.svg" alt="Version 2.0"&gt;
-  &lt;img src="https://img.shields.io/badge/python-3.6+-green.svg" alt="Python 3.6+"&gt;
-  &lt;img src="https://img.shields.io/badge/platform-Android-brightgreen.svg" alt="Android"&gt;
-  &lt;img src="https://img.shields.io/badge/checks-537+-orange.svg" alt="537+ Checks"&gt;
-  &lt;img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"&gt;
-&lt;/p&gt;
+
 <h2>Overview</h2>
 <p><strong>HARDAX</strong> (Hardening Audit eXaminer) is a comprehensive Android security configuration auditor designed for penetration testers, security researchers, and compliance auditors. It performs <strong>537+ security checks</strong> across <strong>19 categories</strong> to assess the security posture of Android devices.</p>
 <h2>Key Features</h2>
@@ -48,9 +42,6 @@ Feature | Description
 <h2>License</h2>
 <p>MIT License - See <a href="https://claude.ai/blob/main/LICENSE">LICENSE</a> for details.</p>
 <hr>
-&lt;p align="center"&gt;
-  &lt;b&gt;Made with ❤️ for the Security Research Community&lt;/b&gt;
-&lt;/p&gt;</body></html># HARDAX - Hardening Audit eXaminer
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.0-blue.svg" alt="Version 2.0">
