@@ -39,18 +39,6 @@ Feature | Description
 </ul>
 
 
-## Key Features
-
-| Feature | Description |
-|---------|-------------|
-| 🔍 **537+ Security Checks** | Comprehensive coverage across 19 security categories |
-| 📱 **Multi-Device Support** | POS terminals, smartphones, IoT, automotive, medical devices |
-| 🔌 **Dual Connection Modes** | ADB (USB/Network) and SSH support |
-| 📊 **Multiple Report Formats** | TXT, CSV, and interactive HTML reports |
-| 🔐 **Root Detection** | Auto-detects and leverages root access when available |
-| 📜 **Certificate Auditing** | Full CA certificate analysis with expiry tracking |
-| 🧩 **Extensible** | Add custom checks via simple JSON files |
-| 🎯 **PCI-DSS Ready** | Includes POS-specific compliance checks |
 
 ## Quick Start
 
@@ -66,41 +54,6 @@ adb devices
 python3 hardax.py
 ```
 
-## Supported Devices
-
-| Category | Examples |
-|----------|----------|
-| **POS Terminals** | PAX, Verifone, Ingenico, Sunmi, Newland, Clover, Square |
-| **Smartphones** | Samsung, Pixel, OnePlus, Xiaomi, Huawei, etc. |
-| **IoT Devices** | Android Things, AOSP-based smart devices |
-| **Automotive** | Android Auto head units, infotainment systems |
-| **Medical** | Android-based clinical devices |
-| **Enterprise** | Collaboration panels (Poly, Neat, Webex) |
-| **Wearables** | Wear OS devices |
-
-## Sample Output
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                    HARDAX v2.0 - Security Audit              ║
-╠══════════════════════════════════════════════════════════════╣
-║  Device: Pixel 6 Pro (raven)                                 ║
-║  Android: 14 | API: 34 | Build: UQ1A.240205.004              ║
-║  Root: magisk (v26.4)                                        ║
-╠══════════════════════════════════════════════════════════════╣
-║  ✓ SAFE: 312    ⚠ WARNING: 89    ✗ CRITICAL: 23             ║
-║  ? VERIFY: 45   ℹ INFO: 68                                   ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-## Documentation
-
-- [[Installation]] - Setup and requirements
-- [[Usage]] - Command-line options and examples
-- [[Check Categories]] - Detailed breakdown of all checks
-- [[Output Formats]] - Report types and interpretation
-- [[Extending HARDAX]] - Adding custom security checks
-- [[FAQ]] - Frequently asked questions
 
 ## Author
 
