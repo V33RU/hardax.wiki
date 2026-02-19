@@ -82,23 +82,6 @@ python3 hardax.py
 | **Enterprise** | Collaboration panels (Poly, Neat, Webex) |
 | **Wearables** | Wear OS devices |
 
-## Check Categories
-
-HARDAX performs checks across **19 security categories**:
-
-| Category | Checks | Focus Area |
-|----------|--------|------------|
-| SYSTEM | 89+ | Kernel hardening, TEE, memory protection |
-| NETWORK | 74+ | Open ports, WiFi, VPN, protocols |
-| PRIVACY | 51+ | Biometrics, location, sensors |
-| APPS | 50+ | Permissions, overlays, package security |
-| BLUETOOTH | 29 | BLE/Classic security, KNOB prevention |
-| SELINUX | 25 | Policy enforcement, audit logs |
-| POS_SECURITY | 24+ | PCI-DSS, payment apps, kiosk mode |
-| BOOT_SECURITY | 19 | Verified boot, AVB, dm-verity |
-| MALWARE | 16+ | Frida, Xposed, RATs, root cloaking |
-| [[See all categories →](https://claude.ai/chat/Check-Categories)](Check-Categories) | | |
-
 ## Sample Output
 
 ```
